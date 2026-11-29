@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-11-28)
+## Latest Technology Updates (2026-11-29)
 
-[![Firebase: 62](https://img.shields.io/badge/Firebase-62%25-yellow?style=flat-square)](https://www.isthistechdead.com/firebase) [![Svelte: 41](https://img.shields.io/badge/Svelte-41%25-green?style=flat-square)](https://www.isthistechdead.com/svelte) [![elm: 59](https://img.shields.io/badge/elm-59%25-yellow?style=flat-square)](https://www.isthistechdead.com/elm) [![Nuxt.js: 36](https://img.shields.io/badge/Nuxt.js-36%25-green?style=flat-square)](https://www.isthistechdead.com/nuxtjs) [![Vagrant: 81](https://img.shields.io/badge/Vagrant-81%25-orange?style=flat-square)](https://www.isthistechdead.com/vagrant) [![backbonejs: 86](https://img.shields.io/badge/backbonejs-86%25-red?style=flat-square)](https://www.isthistechdead.com/backbone) 
+[![Flutter: 25](https://img.shields.io/badge/Flutter-25%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/flutter) [![Go: 34](https://img.shields.io/badge/Go-34%25-green?style=flat-square)](https://www.isthistechdead.com/go) [![Ember.js: 64](https://img.shields.io/badge/Ember.js-64%25-yellow?style=flat-square)](https://www.isthistechdead.com/emberjs) [![React: 29](https://img.shields.io/badge/React-29%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/react) [![Symfony: 49](https://img.shields.io/badge/Symfony-49%25-green?style=flat-square)](https://www.isthistechdead.com/symfony) [![PHP: 17](https://img.shields.io/badge/PHP-17%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/php) 
 ## Project Components
 
 This monorepo contains two main components:
