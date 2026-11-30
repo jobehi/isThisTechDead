@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-11-29)
+## Latest Technology Updates (2026-11-30)
 
-[![Flutter: 25](https://img.shields.io/badge/Flutter-25%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/flutter) [![Go: 34](https://img.shields.io/badge/Go-34%25-green?style=flat-square)](https://www.isthistechdead.com/go) [![Ember.js: 64](https://img.shields.io/badge/Ember.js-64%25-yellow?style=flat-square)](https://www.isthistechdead.com/emberjs) [![React: 29](https://img.shields.io/badge/React-29%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/react) [![Symfony: 49](https://img.shields.io/badge/Symfony-49%25-green?style=flat-square)](https://www.isthistechdead.com/symfony) [![PHP: 17](https://img.shields.io/badge/PHP-17%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/php) 
+[![Ruby: 42](https://img.shields.io/badge/Ruby-42%25-green?style=flat-square)](https://www.isthistechdead.com/ruby) [![Elixir: 45](https://img.shields.io/badge/Elixir-45%25-green?style=flat-square)](https://www.isthistechdead.com/elixir) [![C#: 45](https://img.shields.io/badge/C#-45%25-green?style=flat-square)](https://www.isthistechdead.com/csharp) [![Dart: 44](https://img.shields.io/badge/Dart-44%25-green?style=flat-square)](https://www.isthistechdead.com/dart) [![Java: 38](https://img.shields.io/badge/Java-38%25-green?style=flat-square)](https://www.isthistechdead.com/java) [![JavaScript: 43](https://img.shields.io/badge/JavaScript-43%25-green?style=flat-square)](https://www.isthistechdead.com/javascript) 
 ## Project Components
 
 This monorepo contains two main components:
