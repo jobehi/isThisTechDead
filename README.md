@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-11-30)
+## Latest Technology Updates (2026-12-01)
 
-[![Ruby: 42](https://img.shields.io/badge/Ruby-42%25-green?style=flat-square)](https://www.isthistechdead.com/ruby) [![Elixir: 45](https://img.shields.io/badge/Elixir-45%25-green?style=flat-square)](https://www.isthistechdead.com/elixir) [![C#: 45](https://img.shields.io/badge/C#-45%25-green?style=flat-square)](https://www.isthistechdead.com/csharp) [![Dart: 44](https://img.shields.io/badge/Dart-44%25-green?style=flat-square)](https://www.isthistechdead.com/dart) [![Java: 38](https://img.shields.io/badge/Java-38%25-green?style=flat-square)](https://www.isthistechdead.com/java) [![JavaScript: 43](https://img.shields.io/badge/JavaScript-43%25-green?style=flat-square)](https://www.isthistechdead.com/javascript) 
+[![Visual Studio Code: 24](https://img.shields.io/badge/Visual%20Studio%20Code-24%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/vscode) [![Scala: 47](https://img.shields.io/badge/Scala-47%25-green?style=flat-square)](https://www.isthistechdead.com/scala) [![Git: 29](https://img.shields.io/badge/Git-29%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/git) [![Swift: 35](https://img.shields.io/badge/Swift-35%25-green?style=flat-square)](https://www.isthistechdead.com/swift) [![Docker: 25](https://img.shields.io/badge/Docker-25%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/docker) [![Terraform: 45](https://img.shields.io/badge/Terraform-45%25-green?style=flat-square)](https://www.isthistechdead.com/terraform) 
 ## Project Components
 
 This monorepo contains two main components:
