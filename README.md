@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-06)
+## Latest Technology Updates (2026-12-07)
 
-[![Silverlight: 86](https://img.shields.io/badge/Silverlight-86%25-red?style=flat-square)](https://www.isthistechdead.com/silverlight) [![Deno: 44](https://img.shields.io/badge/Deno-44%25-green?style=flat-square)](https://www.isthistechdead.com/deno) [![Ruby on Rails: 33](https://img.shields.io/badge/Ruby%20on%20Rails-33%25-green?style=flat-square)](https://www.isthistechdead.com/rails) [![jQuery: 65](https://img.shields.io/badge/jQuery-65%25-yellow?style=flat-square)](https://www.isthistechdead.com/jquery) [![Node.js: 27](https://img.shields.io/badge/Node.js-27%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/nodejs) [![Spring boot: 27](https://img.shields.io/badge/Spring%20boot-27%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/spring) 
+[![Compose Multiplatform: 59](https://img.shields.io/badge/Compose%20Multiplatform-59%25-yellow?style=flat-square)](https://www.isthistechdead.com/compose-mp) [![Gatsby: 79](https://img.shields.io/badge/Gatsby-79%25-orange?style=flat-square)](https://www.isthistechdead.com/gatsbyjs) [![Xamarin: 82](https://img.shields.io/badge/Xamarin-82%25-orange?style=flat-square)](https://www.isthistechdead.com/xamarin) [![Axum: 43](https://img.shields.io/badge/Axum-43%25-green?style=flat-square)](https://www.isthistechdead.com/axum) [![Actix Web: 38](https://img.shields.io/badge/Actix%20Web-38%25-green?style=flat-square)](https://www.isthistechdead.com/actix-web) [![laravel: 33](https://img.shields.io/badge/laravel-33%25-green?style=flat-square)](https://www.isthistechdead.com/laravel) 
 ## Project Components
 
 This monorepo contains two main components:
