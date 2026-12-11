@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-10)
+## Latest Technology Updates (2026-12-11)
 
-[![Typescript: 38](https://img.shields.io/badge/Typescript-38%25-green?style=flat-square)](https://www.isthistechdead.com/typescript) [![MySQL: 50](https://img.shields.io/badge/MySQL-50%25-green?style=flat-square)](https://www.isthistechdead.com/mysql) [![Orleans: 53](https://img.shields.io/badge/Orleans-53%25-yellow?style=flat-square)](https://www.isthistechdead.com/orleans) [![PostgreSQL: 23](https://img.shields.io/badge/PostgreSQL-23%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/postgresql) [![Angular: 32](https://img.shields.io/badge/Angular-32%25-green?style=flat-square)](https://www.isthistechdead.com/angular) [![ASP.NET: 48](https://img.shields.io/badge/ASP.NET-48%25-green?style=flat-square)](https://www.isthistechdead.com/asp.net) 
+[![strapi: 53](https://img.shields.io/badge/strapi-53%25-yellow?style=flat-square)](https://www.isthistechdead.com/strapi) [![Solar2D: 74](https://img.shields.io/badge/Solar2D-74%25-orange?style=flat-square)](https://www.isthistechdead.com/solar2d) [![django: 57](https://img.shields.io/badge/django-57%25-yellow?style=flat-square)](https://www.isthistechdead.com/django) [![FastAPI: 43](https://img.shields.io/badge/FastAPI-43%25-green?style=flat-square)](https://www.isthistechdead.com/fastapi) [![Capacitor: 51](https://img.shields.io/badge/Capacitor-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/capacitor) [![NativeScript: 62](https://img.shields.io/badge/NativeScript-62%25-yellow?style=flat-square)](https://www.isthistechdead.com/nativescript) 
 ## Project Components
 
 This monorepo contains two main components:
