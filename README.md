@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-11)
+## Latest Technology Updates (2026-12-12)
 
-[![strapi: 53](https://img.shields.io/badge/strapi-53%25-yellow?style=flat-square)](https://www.isthistechdead.com/strapi) [![Solar2D: 74](https://img.shields.io/badge/Solar2D-74%25-orange?style=flat-square)](https://www.isthistechdead.com/solar2d) [![django: 57](https://img.shields.io/badge/django-57%25-yellow?style=flat-square)](https://www.isthistechdead.com/django) [![FastAPI: 43](https://img.shields.io/badge/FastAPI-43%25-green?style=flat-square)](https://www.isthistechdead.com/fastapi) [![Capacitor: 51](https://img.shields.io/badge/Capacitor-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/capacitor) [![NativeScript: 62](https://img.shields.io/badge/NativeScript-62%25-yellow?style=flat-square)](https://www.isthistechdead.com/nativescript) 
+[![Firebase: 59](https://img.shields.io/badge/Firebase-59%25-yellow?style=flat-square)](https://www.isthistechdead.com/firebase) [![Svelte: 42](https://img.shields.io/badge/Svelte-42%25-green?style=flat-square)](https://www.isthistechdead.com/svelte) [![elm: 67](https://img.shields.io/badge/elm-67%25-yellow?style=flat-square)](https://www.isthistechdead.com/elm) [![Nuxt.js: 41](https://img.shields.io/badge/Nuxt.js-41%25-green?style=flat-square)](https://www.isthistechdead.com/nuxtjs) [![Vagrant: 78](https://img.shields.io/badge/Vagrant-78%25-orange?style=flat-square)](https://www.isthistechdead.com/vagrant) [![backbonejs: 87](https://img.shields.io/badge/backbonejs-87%25-red?style=flat-square)](https://www.isthistechdead.com/backbone) 
 ## Project Components
 
 This monorepo contains two main components:
