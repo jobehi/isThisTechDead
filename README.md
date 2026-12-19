@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-18)
+## Latest Technology Updates (2026-12-19)
 
-[![Astro: 30](https://img.shields.io/badge/Astro-30%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/astro) [![Flask: 59](https://img.shields.io/badge/Flask-59%25-yellow?style=flat-square)](https://www.isthistechdead.com/flask) [![CodeIgniter: 60](https://img.shields.io/badge/CodeIgniter-60%25-yellow?style=flat-square)](https://www.isthistechdead.com/code-igniter) [![NestJS: 40](https://img.shields.io/badge/NestJS-40%25-green?style=flat-square)](https://www.isthistechdead.com/nest) [![Drupal: 56](https://img.shields.io/badge/Drupal-56%25-yellow?style=flat-square)](https://www.isthistechdead.com/drupal) [![Supabase: 41](https://img.shields.io/badge/Supabase-41%25-green?style=flat-square)](https://www.isthistechdead.com/supabase) 
+[![Phoenix Framework: 51](https://img.shields.io/badge/Phoenix%20Framework-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/phoenix) [![Vue.js: 60](https://img.shields.io/badge/Vue.js-60%25-yellow?style=flat-square)](https://www.isthistechdead.com/vuejs) [![Cake PHP: 46](https://img.shields.io/badge/Cake%20PHP-46%25-green?style=flat-square)](https://www.isthistechdead.com/cakephp) [![Kotlin: 28](https://img.shields.io/badge/Kotlin-28%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/kotlin) [![WordPress: 43](https://img.shields.io/badge/WordPress-43%25-green?style=flat-square)](https://www.isthistechdead.com/wordpress) [![MongoDB: 48](https://img.shields.io/badge/MongoDB-48%25-green?style=flat-square)](https://www.isthistechdead.com/mongodb) 
 ## Project Components
 
 This monorepo contains two main components:
