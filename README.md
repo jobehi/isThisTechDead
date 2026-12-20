@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-19)
+## Latest Technology Updates (2026-12-20)
 
-[![Phoenix Framework: 51](https://img.shields.io/badge/Phoenix%20Framework-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/phoenix) [![Vue.js: 60](https://img.shields.io/badge/Vue.js-60%25-yellow?style=flat-square)](https://www.isthistechdead.com/vuejs) [![Cake PHP: 46](https://img.shields.io/badge/Cake%20PHP-46%25-green?style=flat-square)](https://www.isthistechdead.com/cakephp) [![Kotlin: 28](https://img.shields.io/badge/Kotlin-28%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/kotlin) [![WordPress: 43](https://img.shields.io/badge/WordPress-43%25-green?style=flat-square)](https://www.isthistechdead.com/wordpress) [![MongoDB: 48](https://img.shields.io/badge/MongoDB-48%25-green?style=flat-square)](https://www.isthistechdead.com/mongodb) 
+[![Silverlight: 86](https://img.shields.io/badge/Silverlight-86%25-red?style=flat-square)](https://www.isthistechdead.com/silverlight) [![Deno: 50](https://img.shields.io/badge/Deno-50%25-green?style=flat-square)](https://www.isthistechdead.com/deno) [![Ruby on Rails: 26](https://img.shields.io/badge/Ruby%20on%20Rails-26%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/rails) [![jQuery: 63](https://img.shields.io/badge/jQuery-63%25-yellow?style=flat-square)](https://www.isthistechdead.com/jquery) [![Node.js: 22](https://img.shields.io/badge/Node.js-22%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/nodejs) [![Spring boot: 18](https://img.shields.io/badge/Spring%20boot-18%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/spring) 
 ## Project Components
 
 This monorepo contains two main components:
