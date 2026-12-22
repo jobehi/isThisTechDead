@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-21)
+## Latest Technology Updates (2026-12-22)
 
-[![Compose Multiplatform: 51](https://img.shields.io/badge/Compose%20Multiplatform-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/compose-mp) [![Gatsby: 75](https://img.shields.io/badge/Gatsby-75%25-orange?style=flat-square)](https://www.isthistechdead.com/gatsbyjs) [![Xamarin: 78](https://img.shields.io/badge/Xamarin-78%25-orange?style=flat-square)](https://www.isthistechdead.com/xamarin) [![Axum: 45](https://img.shields.io/badge/Axum-45%25-green?style=flat-square)](https://www.isthistechdead.com/axum) [![Actix Web: 44](https://img.shields.io/badge/Actix%20Web-44%25-green?style=flat-square)](https://www.isthistechdead.com/actix-web) [![laravel: 36](https://img.shields.io/badge/laravel-36%25-green?style=flat-square)](https://www.isthistechdead.com/laravel) 
+[![Tailwind: 46](https://img.shields.io/badge/Tailwind-46%25-green?style=flat-square)](https://www.isthistechdead.com/tailwind) [![angular.js: 82](https://img.shields.io/badge/angular.js-82%25-orange?style=flat-square)](https://www.isthistechdead.com/angularjs) [![Ionic: 47](https://img.shields.io/badge/Ionic-47%25-green?style=flat-square)](https://www.isthistechdead.com/ionic) [![Laravel Livewire: 60](https://img.shields.io/badge/Laravel%20Livewire-60%25-yellow?style=flat-square)](https://www.isthistechdead.com/laravel-livewire) [![Magento: 52](https://img.shields.io/badge/Magento-52%25-yellow?style=flat-square)](https://www.isthistechdead.com/magento) [![October CMS: 75](https://img.shields.io/badge/October%20CMS-75%25-orange?style=flat-square)](https://www.isthistechdead.com/october) 
 ## Project Components
 
 This monorepo contains two main components:
