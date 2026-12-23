@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-22)
+## Latest Technology Updates (2026-12-23)
 
-[![Tailwind: 46](https://img.shields.io/badge/Tailwind-46%25-green?style=flat-square)](https://www.isthistechdead.com/tailwind) [![angular.js: 82](https://img.shields.io/badge/angular.js-82%25-orange?style=flat-square)](https://www.isthistechdead.com/angularjs) [![Ionic: 47](https://img.shields.io/badge/Ionic-47%25-green?style=flat-square)](https://www.isthistechdead.com/ionic) [![Laravel Livewire: 60](https://img.shields.io/badge/Laravel%20Livewire-60%25-yellow?style=flat-square)](https://www.isthistechdead.com/laravel-livewire) [![Magento: 52](https://img.shields.io/badge/Magento-52%25-yellow?style=flat-square)](https://www.isthistechdead.com/magento) [![October CMS: 75](https://img.shields.io/badge/October%20CMS-75%25-orange?style=flat-square)](https://www.isthistechdead.com/october) 
+[![Joomla! CMS: 64](https://img.shields.io/badge/Joomla!%20CMS-64%25-yellow?style=flat-square)](https://www.isthistechdead.com/joomla) [![Ansible: 48](https://img.shields.io/badge/Ansible-48%25-green?style=flat-square)](https://www.isthistechdead.com/ansible) [![Avalonia: 53](https://img.shields.io/badge/Avalonia-53%25-yellow?style=flat-square)](https://www.isthistechdead.com/avalonia) [![Electron: 36](https://img.shields.io/badge/Electron-36%25-green?style=flat-square)](https://www.isthistechdead.com/electron) [![Express js: 68](https://img.shields.io/badge/Express%20js-68%25-yellow?style=flat-square)](https://www.isthistechdead.com/expressjs) [![Rust: 22](https://img.shields.io/badge/Rust-22%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/rust) 
 ## Project Components
 
 This monorepo contains two main components:
