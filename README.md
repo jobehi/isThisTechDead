@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-23)
+## Latest Technology Updates (2026-12-24)
 
-[![Joomla! CMS: 64](https://img.shields.io/badge/Joomla!%20CMS-64%25-yellow?style=flat-square)](https://www.isthistechdead.com/joomla) [![Ansible: 48](https://img.shields.io/badge/Ansible-48%25-green?style=flat-square)](https://www.isthistechdead.com/ansible) [![Avalonia: 53](https://img.shields.io/badge/Avalonia-53%25-yellow?style=flat-square)](https://www.isthistechdead.com/avalonia) [![Electron: 36](https://img.shields.io/badge/Electron-36%25-green?style=flat-square)](https://www.isthistechdead.com/electron) [![Express js: 68](https://img.shields.io/badge/Express%20js-68%25-yellow?style=flat-square)](https://www.isthistechdead.com/expressjs) [![Rust: 22](https://img.shields.io/badge/Rust-22%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/rust) 
+[![Typescript: 32](https://img.shields.io/badge/Typescript-32%25-green?style=flat-square)](https://www.isthistechdead.com/typescript) [![MySQL: 47](https://img.shields.io/badge/MySQL-47%25-green?style=flat-square)](https://www.isthistechdead.com/mysql) [![Orleans: 62](https://img.shields.io/badge/Orleans-62%25-yellow?style=flat-square)](https://www.isthistechdead.com/orleans) [![PostgreSQL: 27](https://img.shields.io/badge/PostgreSQL-27%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/postgresql) [![Angular: 30](https://img.shields.io/badge/Angular-30%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/angular) [![ASP.NET: 44](https://img.shields.io/badge/ASP.NET-44%25-green?style=flat-square)](https://www.isthistechdead.com/asp.net) 
 ## Project Components
 
 This monorepo contains two main components:
