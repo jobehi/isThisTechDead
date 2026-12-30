@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-29)
+## Latest Technology Updates (2026-12-30)
 
-[![Visual Studio Code: 21](https://img.shields.io/badge/Visual%20Studio%20Code-21%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/vscode) [![Scala: 65](https://img.shields.io/badge/Scala-65%25-yellow?style=flat-square)](https://www.isthistechdead.com/scala) [![Git: 30](https://img.shields.io/badge/Git-30%25-green?style=flat-square)](https://www.isthistechdead.com/git) [![Swift: 39](https://img.shields.io/badge/Swift-39%25-green?style=flat-square)](https://www.isthistechdead.com/swift) [![Docker: 32](https://img.shields.io/badge/Docker-32%25-green?style=flat-square)](https://www.isthistechdead.com/docker) [![Terraform: 56](https://img.shields.io/badge/Terraform-56%25-yellow?style=flat-square)](https://www.isthistechdead.com/terraform) 
+[![React Native: 29](https://img.shields.io/badge/React%20Native-29%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/react-native) [![Next.js: 31](https://img.shields.io/badge/Next.js-31%25-green?style=flat-square)](https://www.isthistechdead.com/nextjs) [![Perl: 51](https://img.shields.io/badge/Perl-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/perl) [![Kubernetes: 37](https://img.shields.io/badge/Kubernetes-37%25-green?style=flat-square)](https://www.isthistechdead.com/kubernetes) [![Microsoft Azure: 44](https://img.shields.io/badge/Microsoft%20Azure-44%25-green?style=flat-square)](https://www.isthistechdead.com/azure) [![.NET: 24](https://img.shields.io/badge/.NET-24%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/dot.net) 
 ## Project Components
 
 This monorepo contains two main components:
