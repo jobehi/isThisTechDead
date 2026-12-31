@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-30)
+## Latest Technology Updates (2026-12-31)
 
-[![React Native: 29](https://img.shields.io/badge/React%20Native-29%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/react-native) [![Next.js: 31](https://img.shields.io/badge/Next.js-31%25-green?style=flat-square)](https://www.isthistechdead.com/nextjs) [![Perl: 51](https://img.shields.io/badge/Perl-51%25-yellow?style=flat-square)](https://www.isthistechdead.com/perl) [![Kubernetes: 37](https://img.shields.io/badge/Kubernetes-37%25-green?style=flat-square)](https://www.isthistechdead.com/kubernetes) [![Microsoft Azure: 44](https://img.shields.io/badge/Microsoft%20Azure-44%25-green?style=flat-square)](https://www.isthistechdead.com/azure) [![.NET: 24](https://img.shields.io/badge/.NET-24%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/dot.net) 
+[![Lynx: 54](https://img.shields.io/badge/Lynx-54%25-yellow?style=flat-square)](https://www.isthistechdead.com/lynx) [![Python: 25](https://img.shields.io/badge/Python-25%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/python) [![cordova: 94](https://img.shields.io/badge/cordova-94%25-red?style=flat-square)](https://www.isthistechdead.com/cordova) [![meteor: 54](https://img.shields.io/badge/meteor-54%25-yellow?style=flat-square)](https://www.isthistechdead.com/meteor) [![.NET MAUI: 37](https://img.shields.io/badge/.NET%20MAUI-37%25-green?style=flat-square)](https://www.isthistechdead.com/maui) [![Amazon Web Services: 66](https://img.shields.io/badge/Amazon%20Web%20Services-66%25-yellow?style=flat-square)](https://www.isthistechdead.com/aws) 
 ## Project Components
 
 This monorepo contains two main components:
