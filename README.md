@@ -17,9 +17,9 @@ A digital hospice for technologies that were once the darlings of LinkedIn influ
 
 We track the slow, painful decline of frameworks, languages, and tools that promised to revolutionize your workflow but instead revolutionized your anxiety.
 
-## Latest Technology Updates (2026-12-31)
+## Latest Technology Updates (2027-01-01)
 
-[![Lynx: 54](https://img.shields.io/badge/Lynx-54%25-yellow?style=flat-square)](https://www.isthistechdead.com/lynx) [![Python: 25](https://img.shields.io/badge/Python-25%25-brightgreen?style=flat-square)](https://www.isthistechdead.com/python) [![cordova: 94](https://img.shields.io/badge/cordova-94%25-red?style=flat-square)](https://www.isthistechdead.com/cordova) [![meteor: 54](https://img.shields.io/badge/meteor-54%25-yellow?style=flat-square)](https://www.isthistechdead.com/meteor) [![.NET MAUI: 37](https://img.shields.io/badge/.NET%20MAUI-37%25-green?style=flat-square)](https://www.isthistechdead.com/maui) [![Amazon Web Services: 66](https://img.shields.io/badge/Amazon%20Web%20Services-66%25-yellow?style=flat-square)](https://www.isthistechdead.com/aws) 
+[![Astro: 42](https://img.shields.io/badge/Astro-42%25-green?style=flat-square)](https://www.isthistechdead.com/astro) [![Flask: 66](https://img.shields.io/badge/Flask-66%25-yellow?style=flat-square)](https://www.isthistechdead.com/flask) [![CodeIgniter: 66](https://img.shields.io/badge/CodeIgniter-66%25-yellow?style=flat-square)](https://www.isthistechdead.com/code-igniter) [![NestJS: 36](https://img.shields.io/badge/NestJS-36%25-green?style=flat-square)](https://www.isthistechdead.com/nest) [![Drupal: 63](https://img.shields.io/badge/Drupal-63%25-yellow?style=flat-square)](https://www.isthistechdead.com/drupal) [![Supabase: 43](https://img.shields.io/badge/Supabase-43%25-green?style=flat-square)](https://www.isthistechdead.com/supabase) 
 ## Project Components
 
 This monorepo contains two main components:
